@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-cor="coral">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lucas Ramos, desenvolvedor .NET</title>
+<meta name="description" content="Lucas Ramos, Analista Desenvolvedor .NET Sênior. Backend, microsserviços e Azure DevOps.">
+<meta property="og:title" content="Lucas Ramos, desenvolvedor .NET">
+<meta property="og:description" content="Backend .NET, microsserviços e Azure DevOps. Experiência, projetos e tecnologias.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ramos-coderexpert.github.io/">
+<link rel="canonical" href="https://ramos-coderexpert.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff6144'/%3E%3Cpath d='M9 7v18h14v-4H14V7z' fill='%23201310'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Spline+Sans+Mono:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--hero:#ff6144;--on:#201310;--sombra:#d9442a;--dark:#201310;--bg:light-dark(#fff,#1d1412);--ink:light-dark(#201310,#fbeeea);--sky:light-dark(#c5e2ff,#17344f);--c3:light-dark(#152c56,#8fc1ff);--on3:light-dark(#fff,#0f2142);
+--soft:color-mix(in srgb,var(--ink) 74%,var(--bg));--line:color-mix(in srgb,var(--ink) 18%,var(--bg))}
+/* Paletas de três cores: --hero é a dominante, --sky o apoio e --c3 o destaque. A padrão é a coral, acima. */
+[data-cor=cobalto]{--hero:#2743e8;--on:#fff;--sombra:#1a2fae;--dark:#0c1238;--bg:light-dark(#fff,#0f1226);--ink:light-dark(#10163a,#eef0ff);--sky:light-dark(#ffd9c7,#1e2a66);--c3:#ffcf3f;--on3:#10163a}
+[data-cor=amarelo]{--hero:#ffca2b;--on:#1c1830;--sombra:#dba20a;--dark:#1c1830;--bg:light-dark(#fff,#171426);--ink:light-dark(#1c1830,#f3f0ff);--sky:light-dark(#ddd5ff,#332b5c);--c3:light-dark(#4c2db3,#bda8ff);--on3:light-dark(#fff,#1c1830)}
+[data-cor=vinho]{--hero:#7b1539;--on:#fff;--sombra:#560b26;--dark:#2a0613;--bg:light-dark(#fff,#1d0c13);--ink:light-dark(#2a0a16,#ffeef2);--sky:light-dark(#ffd3cb,#472029);--c3:#ff8a57;--on3:#2a0a16}
+[data-cor=petroleo]{--hero:#0a6b70;--on:#fff;--sombra:#064b4f;--dark:#04282b;--bg:light-dark(#fff,#0b1b1d);--ink:light-dark(#08282b,#e9f7f6);--sky:light-dark(#f6e2b8,#123c40);--c3:#ff7a5c;--on3:#2b0f08}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
+h1,h2{font-stretch:118%;font-weight:750;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(42px,6.4vw,76px)}h2{font-size:clamp(32px,4vw,48px)}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.in{max-width:1200px;margin:auto}
+.coral{background:var(--hero);color:var(--on)}.sky{background:var(--sky)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;font-weight:600;font-size:16px}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:700;text-decoration:none;background:var(--dark);color:#fff}
+.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero{padding-top:14px;padding-bottom:0;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);padding-top:clamp(28px,5vw,64px)}
+.who{padding-bottom:clamp(40px,6vw,88px);align-self:center}
+.role{font-size:clamp(19px,2vw,23px);font-weight:650;line-height:1.3;margin:16px 0 22px}
+.who>p:not(.role){max-width:52ch;margin-bottom:28px;font-size:18px}
+/* cupom */
+.till{align-self:end;position:relative}
+.ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;font-size:15px;font-weight:600;margin-bottom:18px}
+.ctl label{display:block}.ctl input{display:block;width:100%;height:44px;margin:0;accent-color:var(--on);cursor:pointer}
+.slot{height:16px;border-radius:8px;background:var(--dark);position:relative;z-index:1}
+.paper{width:88%;margin:-8px auto 0;padding:34px 24px 40px;background:linear-gradient(#d9d3d0,#fff 34px);color:#201310;font:15px/1.6 'Spline Sans Mono',ui-monospace,monospace;box-shadow:14px 0 0 var(--sombra)}
+.paper div{display:flex;justify-content:space-between;gap:12px}
+.paper hr{border:0;border-top:2px dashed #b5a7a2;margin:12px 0}
+.paper b{font-weight:600}.paper .no{color:#b3130a;font-weight:600}
+#res{display:block;font-size:19px;font-weight:600;line-height:1.3;margin-bottom:4px}
+.paper small{display:block;font-size:13px;color:#66504a;margin-top:14px;line-height:1.45}
+/* trajetoria */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.facts dt{font-size:clamp(26px,3vw,38px);font-weight:750;font-stretch:112%;line-height:1.1;margin-bottom:8px}
+.facts dd{color:var(--soft)}
+.head{display:flex;flex-wrap:wrap;gap:12px 48px;align-items:end;justify-content:space-between;margin-bottom:clamp(28px,4vw,52px)}
+.head p{max-width:46ch}
+.exp{padding-top:0}.exp .proj{align-items:start}
+.perf h3{margin-bottom:24px}.perf p{margin-top:26px;max-width:56ch}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;margin-bottom:18px}
+.bar i{grid-column:1/-1;grid-row:2;height:44px;border-radius:6px;background:color-mix(in srgb,var(--ink) 22%,var(--bg))}.bar .now{background:light-dark(var(--hero),var(--c3))}
+.did h4{margin:0 0 4px;font-size:19px}.proj .did{margin:0}.proj .did li{padding:16px 0}.did li:first-child{border-top:0;padding-top:0!important}
+/* projetos */
+.proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.proj h3{font-size:clamp(26px,3vw,34px);font-stretch:112%;margin-bottom:10px}
+.proj ul{margin:20px 0 26px}.proj li{padding:11px 0;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.tech{font-size:15px;font-weight:600;margin-bottom:22px}
+.sky .btn,.plain .btn{background:var(--ink);color:var(--bg)}
+svg{display:block;width:100%;height:auto}svg text{font:700 19px Archivo,sans-serif;fill:var(--ink)}svg .s{font-weight:450;font-size:15px}
+.plain{border-bottom:1px solid var(--line)}
+.plain .proj{align-items:start}
+/* stack */
+.stack>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:6px 32px;padding:18px 0;border-top:1px solid var(--line);align-items:baseline}
+.stack dt{font-weight:600;color:var(--soft)}.stack dd{font-size:clamp(20px,2.4vw,29px);font-weight:650;line-height:1.25}
+.stack .used dd{font-weight:450}
+/* fortes e fracos */
+.pf{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,6vw,88px)}
+.pf h3{font-size:26px;margin-bottom:18px}.pf h4{margin:0 0 4px;font-size:18px}
+.pf li{padding:18px 0;border-top:2px solid var(--ink)}
+.end{background:var(--c3);color:var(--on3)}.end .btn:not(.alt){background:var(--on3);color:var(--c3)}
+.end h2{max-width:18ch;margin-bottom:28px}
+footer{margin-top:clamp(40px,6vw,80px);font-size:15px}
+@media(max-width:860px){.hero .g,.proj,.pf{grid-template-columns:minmax(0,1fr)}.who{padding-bottom:0}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.till{max-width:520px;width:100%;margin:auto}}
+@media(max-width:480px){nav{gap:0 18px;font-size:15px}.paper{width:94%;padding-inline:16px;font-size:14px;box-shadow:8px 0 0 var(--sombra)}.stack>div{grid-template-columns:minmax(0,1fr)}.ctl{gap:12px;font-size:14px}.facts{gap:28px 20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.lang{display:flex;margin-left:auto;gap:4px}
+button{font:inherit;font-weight:600;color:inherit;background:none;border:0;border-radius:8px;min-width:44px;min-height:44px;padding:0 12px;cursor:pointer}
+button[aria-pressed=true]{box-shadow:inset 0 0 0 2px currentColor}
+.cores{display:flex;margin-left:auto}.cores+.lang{margin-left:0}
+.cores button{display:grid;place-items:center;padding:0}
+.cores i{width:26px;height:26px;border-radius:50%;box-shadow:0 0 0 2px #fff}
+@media(max-width:1000px){.cores{margin-left:-9px}.cores+.lang{margin-left:auto}}
+</style>
+<script>
+// Aplica a cor salva antes de desenhar a página.
+try{const c=localStorage.getItem('cor');if(['coral','cobalto','amarelo','vinho','petroleo'].includes(c))document.documentElement.dataset.cor=c}catch{}
+</script>
+</head>
+<body>
+<header class="band hero coral"><div class="in">
+<nav aria-label="Seções" data-en-label="Sections"><a href="#experiencia" data-en="Experience">Experiência</a><a href="#projetos" data-en="Projects">Projetos</a><a href="#tecnologias" data-en="Technologies">Tecnologias</a><a href="#pontos" data-en="Strengths and growth">Pontos fortes e evolução</a><a href="#contato" data-en="Contact">Contato</a><span class="cores" role="group" aria-label="Cores do site" data-en-label="Site colors">
+<button data-c="coral" aria-label="Coral" data-en-label="Coral" aria-pressed="true"><i style="background:conic-gradient(#ff6144 0 50%,#c5e2ff 0 75%,#152c56 0)"></i></button>
+<button data-c="cobalto" aria-label="Cobalto" data-en-label="Cobalt" aria-pressed="false"><i style="background:conic-gradient(#2743e8 0 50%,#ffd9c7 0 75%,#ffcf3f 0)"></i></button>
+<button data-c="amarelo" aria-label="Amarelo" data-en-label="Yellow" aria-pressed="false"><i style="background:conic-gradient(#ffca2b 0 50%,#ddd5ff 0 75%,#4c2db3 0)"></i></button>
+<button data-c="vinho" aria-label="Vinho" data-en-label="Burgundy" aria-pressed="false"><i style="background:conic-gradient(#7b1539 0 50%,#ffd3cb 0 75%,#ff8a57 0)"></i></button>
+<button data-c="petroleo" aria-label="Petróleo" data-en-label="Teal" aria-pressed="false"><i style="background:conic-gradient(#0a6b70 0 50%,#f6e2b8 0 75%,#ff7a5c 0)"></i></button>
+</span><span class="lang" role="group" aria-label="Idioma / Language"><button id="pt" lang="pt-BR" aria-label="Português" aria-pressed="true">PT</button><button id="en" lang="en" aria-label="English" aria-pressed="false">EN</button></span></nav>
+<div class="g">
+<div class="who">
+<h1>Lucas Ramos</h1>
+<p class="role" data-en="Senior Software Engineer, .NET backend and microservices">Analista Desenvolvedor .NET Sênior, backend e microsserviços</p>
+<p data-en="I build backend services in .NET: REST and gRPC APIs, messaging with RabbitMQ, and data in Oracle, SQL Server and MongoDB. Delivery runs through Azure DevOps and Kubernetes.">Construo serviços de backend em .NET: APIs REST e gRPC, mensageria com RabbitMQ e dados em Oracle, SQL Server e MongoDB. A entrega passa por Azure DevOps e Kubernetes.</p>
+<div class="row"><a class="btn" href="https://www.linkedin.com/in/lucas-ramos-dotnet-developer">LinkedIn</a><a class="btn alt" href="https://github.com/ramos-coderexpert">GitHub</a></div>
+</div>
+<div class="till">
+<div class="ctl">
+<label for="qtd"><span data-en="Quantity">Quantidade</span><input id="qtd" type="range" min="1" max="8" value="2"></label>
+<label for="saldo"><span data-en="Balance">Saldo</span><input id="saldo" type="range" min="0" max="1000" step="50" value="500"></label>
+<label for="est"><span data-en="Stock">Estoque</span><input id="est" type="range" min="0" max="8" value="5"></label>
+</div>
+<div class="slot"></div>
+<div class="paper">
+<div><span id="item">2 x Teclado</span><span id="total">R$ 300,00</span></div>
+<hr>
+<div><span><span data-en="Balance">Saldo</span> <span id="s0">R$ 500,00</span></span><span id="sok">suficiente</span></div>
+<div><span><span data-en="Stock">Estoque</span> <span id="e0">5</span></span><span id="eok">suficiente</span></div>
+<hr>
+<div role="status"><span><b id="res">Venda registrada</b><span id="msg">Saldo e estoque atualizados juntos.</span></span></div>
+<hr>
+<div><span data-en="Final balance">Saldo final</span><b id="s1">R$ 200,00</b></div>
+<div><span data-en="Final stock">Estoque final</span><b id="e1">3</b></div>
+<small data-en="Move the controls above. This is a simulation, with sample values, of the sales rule in my GestaoDeVendas project.">Mexa nos controles acima. É uma simulação, com valores de exemplo, da regra de venda do meu projeto GestaoDeVendas.</small>
+</div></div>
+</div></div></header>
+
+<main>
+<section class="band" aria-label="Trajetória"><dl class="in facts">
+<div><dt data-en="7 years">7 anos</dt><dd data-en="building software, with a focus on .NET backend">desenvolvendo software, com foco em backend .NET</dd></div>
+<div><dt data-en="4 sectors">4 setores</dt><dd data-en="healthcare, education, automotive and financial">saúde, educação, automotivo e financeiro</dd></div>
+<div><dt data-en="Fluent English">Inglês fluente</dt><dd data-en="C2 level on the EF SET, with experience in international teams">nível C2 no EF SET, com experiência em times internacionais</dd></div>
+<div><dt>UNINOVE</dt><dd data-en="degree in Systems Analysis and Development, in Brazil">formação em Análise e Desenvolvimento de Sistemas</dd></div>
+</dl></section>
+
+<section class="band exp" id="experiencia"><div class="in">
+<div class="head"><h2 data-en="Backend experience">Experiência em backend</h2></div>
+<div class="proj">
+<div class="perf">
+<h3 data-en="A critical endpoint, about 12 times faster">Um endpoint crítico, cerca de 12 vezes mais rápido</h3>
+<div class="bar"><span><span data-en="Before">Antes</span></span><i style="width:100%"></i><b data-en="about 2 min">cerca de 2 min</b></div>
+<div class="bar"><span><span data-en="After">Depois</span></span><i class="now" style="width:8.3%"></i><b data-en="about 10 s">cerca de 10 s</b></div>
+<p data-en="I optimized the EF Core query without changing the business rule: I fetched only the fields in use, turned off tracking on reads and removed unnecessary loops.">Otimizei a consulta em EF Core sem alterar a regra de negócio: busquei só os campos usados, tirei o rastreamento das leituras e eliminei laços desnecessários.</p>
+</div>
+<ul class="did">
+<li><h4 data-en=".NET microservices">Microsserviços em .NET</h4><p data-en="I develop and maintain services that communicate over gRPC and REST, and through RabbitMQ queues.">Desenvolvo e mantenho serviços que se comunicam por gRPC e REST, e por filas no RabbitMQ.</p></li>
+<li><h4 data-en="Azure DevOps and Kubernetes">Azure DevOps e Kubernetes</h4><p data-en="I maintain repositories and CI/CD pipelines in Azure DevOps and deploy services to Kubernetes.">Mantenho repositórios e pipelines de CI/CD no Azure DevOps e publico os serviços em Kubernetes.</p></li>
+<li><h4 data-en="Oracle and PL/SQL">Oracle e PL/SQL</h4><p data-en="I design database solutions, write procedures and analyze queries together with DBAs.">Desenho soluções em banco, desenvolvo procedures e analiso queries junto com DBAs.</p></li>
+<li><h4 data-en="Legacy and new systems">Sistemas legados e novos</h4><p data-en="I've maintained services on .NET Framework 3.5 and built new ones in .NET Core.">Já mantive serviços em .NET Framework 3.5 e criei serviços novos em .NET Core.</p></li>
+</ul>
+</div></div></section>
+
+<section class="band sky" id="projetos"><div class="in">
+<div class="head"><h2 data-en="Projects">Projetos</h2><p data-en="My professional code is private. Here are a personal project and a study project, both open on GitHub.">Meu código profissional é privado. Aqui estão um projeto pessoal e um de estudo, abertos no GitHub.</p></div>
+<div class="proj">
+<div>
+<h3>GestaoDeVendas</h3>
+<p data-en="API that manages customers, products and sales. If balance or stock is short, the sale is declined and nothing changes.">API que controla clientes, produtos e vendas. Se faltar saldo ou estoque, a venda é recusada e nada é alterado.</p>
+<ul>
+<li data-en="Sale, balance and stock saved in the same transaction">Venda, saldo e estoque gravados na mesma transação</li>
+<li data-en="More than 550 automated tests, run on every code change">Mais de 550 testes automatizados, executados a cada mudança no código</li>
+<li data-en="Role-based access: customers can only see their own record">Acesso por perfil: o cliente consulta só o próprio cadastro</li>
+</ul>
+<p class="tech">.NET 8, EF Core, SQL Server, JWT, xUnit, Docker, GitHub Actions</p>
+<a class="btn" href="https://github.com/ramos-coderexpert/GestaoDeVendas" data-en="View the code">Ver o código</a>
+</div>
+<svg viewBox="0 0 520 440" role="img" aria-label="Camadas do projeto: Api no topo, Application e Infrastructure no meio, Domain na base. As dependências apontam para o Domain.">
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
+<g fill="var(--bg)"><rect x="130" y="6" width="260" height="84" rx="8"/><rect x="6" y="160" width="240" height="94" rx="8"/><rect x="274" y="160" width="240" height="94" rx="8"/></g>
+<rect x="70" y="328" width="380" height="106" rx="8" fill="var(--c3)"/>
+<g stroke="var(--ink)" stroke-width="3" marker-end="url(#m)"><path d="M200 90L150 156"/><path d="M320 90L370 156"/><path d="M140 254L190 324"/><path d="M380 254L330 324"/></g>
+<g text-anchor="middle"><text x="260" y="42">Api</text><text class="s" x="260" y="68" data-en="Routes, authorization, errors">Rotas, autorização e erros</text>
+<text x="126" y="202">Application</text><text class="s" x="126" y="228" data-en="Use cases and validation">Casos de uso e validações</text>
+<text x="394" y="202">Infrastructure</text><text class="s" x="394" y="228" data-en="Database, repositories, JWT">Banco, repositórios e JWT</text>
+<text x="260" y="374" style="fill:var(--on3)">Domain</text><text class="s" x="260" y="402" style="fill:var(--on3)" data-en="Balance and stock rules">Regras de saldo e estoque</text></g>
+</svg>
+</div></div></section>
+
+<section class="band plain" aria-label="APICatalogo"><div class="in proj">
+<div><h3>APICatalogo</h3><p data-en="Product and category catalog API, with user sign-up and login. It is a study project, based on lessons by Macoratti.">API de catálogo de produtos e categorias, com cadastro e login de usuários. É um projeto de estudo, feito a partir do conteúdo do Macoratti.</p></div>
+<div><p class="tech">.NET 8, ASP.NET Core Identity, JWT, EF Core, SQL Server, AutoMapper</p>
+<p style="margin-bottom:24px" data-en="I practiced authentication, pagination, filtering and rate limiting.">Pratiquei autenticação, paginação, filtros e limite de requisições.</p>
+<a class="btn" href="https://github.com/ramos-coderexpert/APICatalogo" data-en="View the code">Ver o código</a></div>
+</div></section>
+
+<section class="band" id="tecnologias"><div class="in">
+<div class="head"><h2 data-en="Technologies">Tecnologias</h2></div>
+<dl class="stack">
+<div><dt data-en="Backend">Backend</dt><dd>C#, .NET, ASP.NET Core, EF Core, Dapper</dd></div>
+<div><dt data-en="Microservices">Microsserviços</dt><dd>gRPC, REST, RabbitMQ</dd></div>
+<div><dt data-en="Azure and delivery">Azure e entrega</dt><dd>Azure DevOps, Kubernetes, Docker</dd></div>
+<div><dt data-en="Data">Dados</dt><dd>Oracle (PL/SQL), SQL Server, MongoDB</dd></div>
+<div><dt data-en="Testing">Testes</dt><dd>xUnit, Moq, FluentAssertions</dd></div>
+<div class="used"><dt data-en="I've also used">Também já usei</dt><dd>MuleSoft, AWS API Gateway, SignalR, Splunk</dd></div>
+</dl></div></section>
+
+<section class="band sky" id="pontos"><div class="in">
+<div class="head"><h2 data-en="Strengths and growth">Pontos fortes e evolução</h2></div>
+<div class="pf">
+<div><h3 data-en="What I do well">Onde sou forte</h3><ul>
+<li><h4 data-en="Consistent data">Dados consistentes</h4><p data-en="In GestaoDeVendas, either the whole sale is saved or nothing changes.">No GestaoDeVendas, ou a venda inteira é gravada, ou nada muda.</p></li>
+<li><h4 data-en="Automated testing">Testes automatizados</h4><p data-en="The same project has more than 550 tests, and they run without a database or Docker.">São mais de 550 no mesmo projeto, e eles rodam sem banco e sem Docker.</p></li>
+<li><h4 data-en="Well-organized code">Código organizado</h4><p data-en="Each layer has one responsibility, and a test fails if anyone breaks that separation.">Cada camada tem uma responsabilidade, e um teste avisa se alguém quebrar essa divisão.</p></li>
+<li><h4 data-en="Mentoring and communication">Mentoria e comunicação</h4><p data-en="I mentor interns, have trained about 10 people on an integration tool and have worked with English as the main language.">Oriento estagiários, já capacitei cerca de 10 pessoas em uma ferramenta de integração e trabalhei com inglês como idioma principal.</p></li>
+</ul></div>
+<div><h3 data-en="What I keep developing">O que sigo aprimorando</h3><ul>
+<li><h4 data-en="Azure cloud services">Serviços de nuvem no Azure</h4><p data-en="I already use Azure DevOps for code and pipelines, and I keep expanding into the cloud services.">Já uso o Azure DevOps para código e pipelines, e sigo ampliando minha atuação para os serviços de nuvem.</p></li>
+<li><h4 data-en="Application security">Segurança de aplicações</h4><p data-en="GestaoDeVendas already has JWT login and role-based access. The next step is stronger password protection.">O GestaoDeVendas já tem login por JWT e acesso por perfil. O próximo passo é reforçar a proteção das senhas.</p></li>
+<li><h4 data-en="Open projects">Projetos abertos</h4><p data-en="Because my professional code is private, I use open projects to show how I work, and I keep improving each one.">Como meu código profissional é privado, uso projetos abertos para mostrar como trabalho, e continuo evoluindo cada um.</p></li>
+</ul></div>
+</div></div></section>
+</main>
+
+<section class="band end" id="contato"><div class="in">
+<h2 data-en="Let's talk on LinkedIn">Vamos conversar pelo LinkedIn</h2>
+<div class="row"><a class="btn" href="https://www.linkedin.com/in/lucas-ramos-dotnet-developer" data-en="Open LinkedIn">Abrir LinkedIn</a><a class="btn alt" href="https://github.com/ramos-coderexpert" data-en="View GitHub">Ver GitHub</a></div>
+<footer>Lucas Ramos</footer>
+</div></section>
+<script>
+{
+const $=i=>document.getElementById(i),PRECO=150;
+let en=false;
+const L=(p,e)=>en?e:p;
+const brl=v=>v.toLocaleString(L('pt-BR','en-US'),{style:'currency',currency:'BRL'});
+const set=(i,t)=>{if($(i).textContent!==t)$(i).textContent=t};
+const draw=()=>{
+  const q=+$('qtd').value,s=+$('saldo').value,e=+$('est').value,t=q*PRECO,a=s>=t,b=e>=q,ok=a&&b;
+  set('item',q+L(' x Teclado',' x Keyboard'));set('total',brl(t));set('s0',brl(s));set('e0',String(e));
+  for(const[i,v]of[['sok',a],['eok',b]]){set(i,v?L('suficiente','enough'):L('insuficiente','not enough'));$(i).className=v?'':'no'}
+  set('res',ok?L('Venda registrada','Sale recorded'):L('Venda recusada','Sale declined'));$('res').className=ok?'':'no';
+  set('msg',ok?L('Saldo e estoque atualizados juntos.','Balance and stock updated together.'):L('Nada foi alterado.','Nothing was changed.'));
+  set('s1',brl(ok?s-t:s));set('e1',String(ok?e-q:e));
+};
+for(const i of['qtd','saldo','est'])$(i).addEventListener('input',draw);
+// Idioma: o texto em português fica no HTML e o inglês no atributo data-en.
+const tr=[...document.querySelectorAll('[data-en]')].map(el=>[el,el.textContent,el.dataset.en]);
+const rot=[...document.querySelectorAll('[data-en-label]')].map(el=>[el,el.getAttribute('aria-label'),el.dataset.enLabel]);
+const lingua=v=>{
+  en=v;
+  document.documentElement.lang=L('pt-BR','en');
+  document.title=L('Lucas Ramos, desenvolvedor .NET','Lucas Ramos, .NET engineer');
+  for(const[el,p,e]of tr)el.textContent=L(p,e);
+  for(const[el,p,e]of rot){el.setAttribute('aria-label',L(p,e));if(el.dataset.c)el.title=L(p,e)}
+  $('pt').setAttribute('aria-pressed',String(!v));$('en').setAttribute('aria-pressed',String(v));
+  draw();
+};
+const escolher=v=>{lingua(v);try{localStorage.setItem('idioma',v?'en':'pt')}catch{}};
+$('pt').addEventListener('click',()=>escolher(false));
+$('en').addEventListener('click',()=>escolher(true));
+// Ordem: link com #en ou #pt, última escolha, idioma do navegador.
+let salvo=null;try{salvo=localStorage.getItem('idioma')}catch{}
+const h=location.hash.slice(1);
+const inicial=h==='en'||h==='pt'?h:salvo||(/^pt/i.test(navigator.language)?'pt':'en');
+lingua(inicial==='en');
+const bs=[...document.querySelectorAll('[data-c]')];
+const cor=c=>{
+  document.documentElement.dataset.cor=c;
+  for(const x of bs)x.setAttribute('aria-pressed',String(x.dataset.c===c));
+};
+for(const b of bs)b.addEventListener('click',()=>{cor(b.dataset.c);try{localStorage.setItem('cor',b.dataset.c)}catch{}});
+cor(document.documentElement.dataset.cor);
+}
+</script>
+</body>
+</html>
